@@ -38,7 +38,7 @@
 | 프로젝트 | 한 줄 소개 | 사용 기술 |
 | --- | --- | --- |
 | [**TaleTree**](https://github.com/beak-narea/TaleTree_HW) | IMU 동작 인식과 BLE 통신을 적용한 동화 학습 컨트롤러 | STM32 · BNO085 · BLE · Machine Learning |
-| [**Gaemi**](https://github.com/beak-narea/Geami) & [**Nexus**](https://github.com/beaknarea/U-Nexus) | Ackermann 조향 개선과 다중 센서 ROS 2 통합의 연구용 자율주행 로봇 플랫폼 | ROS 2 · Jetson AGX Orin · LiDAR |
+| [**Gaemi**](https://github.com/beak-narea/Geami) & [**Nexus**](https://github.com/beak-narea/U-Nexus) | Ackermann 조향 개선과 다중 센서 ROS 2 통합의 연구용 자율주행 로봇 플랫폼 | ROS 2 · Jetson AGX Orin · LiDAR |
 | **Loopit** | 스타트업 아이디어를 확률 기반으로 검증하는 AI 서비스 (해커톤 장려상, 팀장) | Next.js · Supabase · Claude |
 
 ## 📚 Research & Activities
